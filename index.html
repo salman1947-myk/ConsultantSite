@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fast Consultant — Office</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a2e0e6b6bb.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Fast<span>Consult</span></div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="callBtn" class="btn small primary">Call Now</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>Professional Consulting Services</h1>
+        <p>Quick advice & practical solutions for small businesses and individuals. Reliable — Fast — Affordable.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn primary">Book Appointment</a>
+          <a href="#services" class="btn outline">Our Services</a>
+        </div>
+        <ul class="quick-info">
+          <li><strong>Location:</strong> Main Street, City</li>
+          <li><strong>Hours:</strong> Mon–Sat, 10:00 – 18:00</li>
+        </ul>
+      </div>
+      <div class="hero-right">
+        <img src="profile.jpg" alt="Office" class="office-photo" />
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <h2>Our Services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Business Consultation</h3>
+          <p>Strategy, planning and operational advice for startups and SMEs.</p>
+        </div>
+        <div class="card">
+          <h3>Personal Advisory</h3>
+          <p>Financial & career guidance to help individuals make smart choices.</p>
+        </div>
+        <div class="card">
+          <h3>Workshops</h3>
+          <p>Short training sessions for teams — practical and hands-on.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section split">
+      <div>
+        <h2>About Us</h2>
+        <p>Fast Consultant is committed to quick, actionable advice. Our consultant has years of experience helping businesses grown fast with clear steps.</p>
+        <ul>
+          <li>Experienced consultant</li>
+          <li>Clear process & follow-ups</li>
+          <li>Affordable hourly rates</li>
+        </ul>
+      </div>
+      <div class="mini-contact">
+        <h3>Office Info</h3>
+        <p><i class="fas fa-phone"></i> +92-3119334060</p>
+        <p><i class="fas fa-envelope"></i> consultant@example.com</p>
+      </div>
+    </section>
+
+    <!-- TIMELINE / EXPERIENCE (optional) -->
+    <section id="experience" class="section glass">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="item"><span class="t">2022–Now</span><div class="c"><strong>Lead Consultant</strong><p>Delivered 50+ projects for local businesses.</p></div></div>
+        <div class="item"><span class="t">2019–2022</span><div class="c"><strong>Freelance</strong><p>Ad-hoc advising & workshops.</p></div></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact & Appointment</h2>
+      <p>Fill the form and we'll contact you to confirm the slot.</p>
+
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="c_name" placeholder="Your name" required />
+        <input type="tel" id="c_phone" placeholder="Phone (whatsapp preferred)" required />
+        <input type="email" id="c_email" placeholder="Email" />
+        <select id="c_service">
+          <option value="business">Business Consultation</option>
+          <option value="personal">Personal Advisory</option>
+          <option value="workshop">Workshop</option>
+        </select>
+        <textarea id="c_msg" placeholder="Brief message / preferred time"></textarea>
+        <div class="actions">
+          <button class="btn primary" type="submit">Send Request</button>
+          <div id="form-status" class="status"></div>
+        </div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Fast Consultant — All rights reserved.</p>
+    </footer>
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
